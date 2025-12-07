@@ -1,0 +1,40 @@
+Prerequisites
+Before running the application, ensure you have the following installed:
+
+Python 3.8+
+
+VS Code (or any code editor)
+
+Installation
+Open the Project Folder in VS Code.
+
+Open a Terminal (Terminal > New Terminal).
+
+Install Requirements by running the following command:
+
+Bash
+
+pip install streamlit tensorflow numpy pillow
+Folder Structure
+Ensure your files are organized exactly like this for the code to work:
+
+Plaintext
+
+Project Folder/
+├── app.py                   # The main interface script
+└── models/                  # Folder containing your AI models
+    └── mobilenet_garbage_model.h5  (or animals_cnn_model.h5)
+How to Run the App
+In the VS Code terminal, ensure you are inside the main project folder.
+
+Run the following command:
+
+Bash
+
+streamlit run app.py
+The application will automatically launch in your default web browser (usually at http://localhost:8501).
+
+Troubleshooting
+"Model not found": Ensure you created a folder named models and placed your .h5 file inside it.
+
+"Command not found": Ensure you installed the requirements using pip install ... successfully.
